@@ -10,4 +10,5 @@
    10  git commit -m "add git command"
    11  history
    12 personal acces token
-
+   13 git push <file name>
+   14 git clone <file name>
