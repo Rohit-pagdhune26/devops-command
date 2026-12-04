@@ -12,3 +12,4 @@
    12 personal acces token
    13 git push <file name>
    14 git clone <file name>
+   15  git huv to local
