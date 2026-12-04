@@ -1,0 +1,11 @@
+1  sudo apt update -y
+    2  mkdir github-practice
+    3  cd github-practice/
+    4  git init
+    5  git status
+    6  touch git.command
+    7  git status
+    8  git add .
+    9  git status
+   10  git commit -m "add git command"
+   11  history
